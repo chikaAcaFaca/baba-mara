@@ -590,6 +590,104 @@ NEXT_PUBLIC_APP_URL=https://baba-mara.com
 
 ---
 
+## COFIN MVP - New Project Setup
+
+**Date**: January 29, 2025
+**Status**: MVP Structure Complete
+
+### Overview
+
+COFIN is a shared coordination app for two adults (primarily divorced parents, also housemates/couples) to manage obligations, agreements, and expenses. This MVP has been set up alongside the existing Baba Mara platform.
+
+### Core Features Implemented
+
+**1. Database Schema** (`supabase/migrations/20250129_cofin_schema.sql`)
+- `shared_spaces` - Two-adult shared spaces (max 2 members)
+- `space_members` - Membership with heart colors (blue/yellow)
+- `children` - Child entities linked to spaces
+- `messages` - Chat with heart-based agreement system
+- `calendar_events` - Shared calendar
+- `expenses` - Expense tracking with categories
+- `token_balances` - Paid feature tokens
+- `ai_interactions` - Cofi AI assistant logs
+- `notification_preferences` - User notification settings
+- RLS policies and helper functions
+
+**2. TypeScript Types** (`lib/cofin/types.ts`)
+- Full type definitions for all COFIN entities
+- Insert/Update types
+- Extended types with relations
+- Heart emoji mappings
+
+**3. App Routes** (`app/[locale]/cofin/`)
+- `/cofin` - Dashboard with space overview
+- `/cofin/onboarding` - Create/join space
+- `/cofin/chat` - 1:1 chat with agreement system
+- `/cofin/calendar` - Shared calendar view
+- `/cofin/expenses` - Expense tracking
+- `/cofin/cofi` - AI assistant (paid feature)
+- `/cofin/settings` - Space and user settings
+
+**4. Components** (`components/cofin/`)
+- `CofinNavigation.tsx` - Desktop sidebar + mobile bottom nav
+- `OnboardingForm.tsx` - Space creation/join wizard
+- `SpaceDashboard.tsx` - Main dashboard view
+- `ChatInterface.tsx` - Real-time chat with heart confirmations
+- `CalendarView.tsx` - Monthly calendar with event creation
+- `ExpensesList.tsx` - Expense list with filters
+- `SettingsForm.tsx` - User/space/notification settings
+- `CofiAssistant.tsx` - AI chat interface
+
+**5. API Routes** (`app/api/cofin/`)
+- `/api/cofin/spaces` - Create/get spaces
+- `/api/cofin/spaces/join` - Join via invite code
+- `/api/cofin/messages` - Send/get messages
+- `/api/cofin/messages/confirm` - Heart confirmation
+- `/api/cofin/cofi` - AI assistant queries
+
+**6. i18n Support** (`messages/en.json`, `messages/sr.json`)
+- Full English translations
+- Full Serbian translations
+- Navigation, onboarding, chat, calendar, expenses, settings
+
+### Agreement System (Heart-Based Confirmation)
+```
+🤍 (none) → 💙 (blue_confirmed) OR 💛 (yellow_confirmed) → 💚 (agreed)
+```
+- Each parent has a heart color (blue or yellow)
+- First tap confirms from one parent
+- Second tap from other parent = "Dogovoreno" (agreed)
+- Only 💚 agreed messages can:
+  - Enter the calendar
+  - Enter expenses
+  - Be read by AI assistant (Cofi)
+
+### Technology Stack
+- Framework: Next.js 15.5.4 (App Router)
+- Database: Supabase PostgreSQL
+- Real-time: Supabase Realtime (for chat)
+- AI: Anthropic Claude (Cofi assistant)
+- Styling: Tailwind CSS v4
+- Icons: Heroicons
+- Dates: date-fns
+
+### What's NOT in MVP
+- Group chat (only 1:1)
+- Legal/court language
+- More than 2 parents
+- Payment between users
+- Export for court
+
+### Next Steps
+1. Test database migrations
+2. Add OCR for receipts (Google Vision)
+3. Voice message recording
+4. Push notifications
+5. Fake call feature (premium)
+6. Mobile app (Capacitor)
+
+---
+
 **Ready for Phase 8: Polish & Deploy** 🚀
 
 Total Completion: **87.5%** (7 of 8 phases)

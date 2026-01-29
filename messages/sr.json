@@ -132,5 +132,219 @@
       "step5": "Slušajte mistično vođenje Babe Mare u realnom vremenu"
     },
     "disclaimer": "Ova tumačenja generiše digitalni savetnik zasnovan na veštačkoj inteligenciji i namenjena su isključivo za zabavne i introspektivne svrhe. Nisu profesionalni saveti."
+  },
+  "Cofin": {
+    "appName": "COFIN",
+    "tagline": "Koordinacija. Dogovor. Jednostavnost.",
+    "navigation": {
+      "home": "Početna",
+      "chat": "Poruke",
+      "calendar": "Kalendar",
+      "expenses": "Troškovi",
+      "cofi": "Cofi",
+      "settings": "Podešavanja"
+    },
+    "onboarding": {
+      "title": "Dobrodošli u COFIN",
+      "subtitle": "Hajde da napravimo vaš zajednički prostor",
+      "createSpace": "Napravi Novi Prostor",
+      "joinSpace": "Pridruži se Postojećem",
+      "spaceType": {
+        "label": "Kakav je prostor?",
+        "parents": "Roditelji",
+        "housemates": "Cimeri",
+        "couple": "Par"
+      },
+      "spaceName": "Ime Prostora",
+      "spaceNamePlaceholder": "npr. Porodična Koordinacija",
+      "yourName": "Vaše Ime za Prikaz",
+      "yourNamePlaceholder": "Kako će vas partner videti",
+      "inviteCode": "Kod za Pozivnicu",
+      "inviteCodePlaceholder": "Unesite kod od partnera",
+      "inviteCodeHelp": "Zatražite kod od vašeg partnera",
+      "create": "Napravi Prostor",
+      "join": "Pridruži se",
+      "shareInvite": "Podelite ovaj kod sa partnerom:",
+      "inviteExpires": "Kod ističe za 7 dana"
+    },
+    "dashboard": {
+      "welcome": "Dobrodošli nazad",
+      "spaceOverview": "Pregled Prostora",
+      "recentActivity": "Nedavna Aktivnost",
+      "upcomingEvents": "Predstojeći Događaji",
+      "recentExpenses": "Nedavni Troškovi",
+      "agreements": "Dogovori",
+      "noUpcoming": "Nema predstojećih događaja",
+      "noRecentExpenses": "Nema nedavnih troškova",
+      "viewAll": "Pogledaj Sve"
+    },
+    "chat": {
+      "partner": "Partner",
+      "placeholder": "Napišite poruku...",
+      "send": "Pošalji",
+      "voiceMessage": "Glasovna poruka",
+      "attachImage": "Priloži sliku",
+      "agreementStatus": {
+        "none": "Tapnite srce da potvrdite",
+        "blue_confirmed": "Čeka se partner",
+        "yellow_confirmed": "Čeka se partner",
+        "agreed": "Dogovoreno"
+      },
+      "hearts": {
+        "empty": "Bez potvrde",
+        "yourTurn": "Tapnite da potvrdite ovaj dogovor",
+        "waiting": "Čeka se potvrda partnera",
+        "agreed": "Oba partnera su se složila"
+      },
+      "systemMessage": {
+        "agreementReached": "Dogovor postignut!"
+      }
+    },
+    "calendar": {
+      "title": "Zajednički Kalendar",
+      "subtitle": "Upravljajte porodičnim događajima i rasporedom",
+      "addEvent": "Dodaj Događaj",
+      "eventTitle": "Naziv Događaja",
+      "eventDescription": "Opis",
+      "eventDate": "Datum",
+      "eventTime": "Vreme",
+      "eventType": {
+        "label": "Tip Događaja",
+        "one_time": "Jednokratni",
+        "recurring": "Ponavljajući"
+      },
+      "assignTo": "Dodeli",
+      "assignToChild": "Za dete",
+      "location": {
+        "label": "Lokacija",
+        "home_a": "Kuća A",
+        "home_b": "Kuća B",
+        "external": "Eksterno",
+        "school": "Škola",
+        "other": "Ostalo"
+      },
+      "today": "Danas",
+      "noEvents": "Nema događaja ovog dana"
+    },
+    "expenses": {
+      "title": "Troškovi",
+      "subtitle": "Pratite i upravljajte zajedničkim troškovima",
+      "addExpense": "Dodaj Trošak",
+      "total": "Ukupno",
+      "shared": "Zajednički",
+      "personal": "Lični",
+      "balance": "Balans",
+      "category": {
+        "label": "Kategorija",
+        "school": "Škola",
+        "sport": "Sport",
+        "health": "Zdravlje",
+        "clothing": "Odeća",
+        "food": "Hrana",
+        "entertainment": "Zabava",
+        "transport": "Prevoz",
+        "gift_shared": "Poklon (zajednički)",
+        "gift_personal": "Poklon (lični)",
+        "other": "Ostalo"
+      },
+      "splitType": {
+        "label": "Tip Podele",
+        "shared": "Podeli 50/50",
+        "personal": "Lični trošak"
+      },
+      "paidBy": "Platio",
+      "forChild": "Za dete",
+      "amount": "Iznos",
+      "receipt": "Račun",
+      "scanReceipt": "Skeniraj Račun (OCR)",
+      "noExpenses": "Nema troškova ovog meseca",
+      "filters": {
+        "all": "Sve",
+        "thisMonth": "Ovaj Mesec",
+        "lastMonth": "Prošli Mesec"
+      }
+    },
+    "cofi": {
+      "title": "Cofi Asistent",
+      "subtitle": "Vaš AI pomoćnik za koordinaciju",
+      "tokensRemaining": "Preostali Tokeni",
+      "agreedMessages": "Dogovorene Poruke",
+      "upgradePrompt": "Nadogradite na Basic plan da koristite AI funkcije",
+      "askCofi": "Pitaj Cofi",
+      "placeholder": "Pitajte o troškovima, rasporedu ili dogovorima...",
+      "examples": {
+        "title": "Probajte pitati:",
+        "expense": "Koliko smo potrošili na školu ovog meseca?",
+        "schedule": "Ko sutra vodi decu?",
+        "summary": "Daj mi pregled dogovora ove nedelje"
+      },
+      "noAccess": {
+        "title": "AI Funkcije Zaključane",
+        "message": "Nadogradite da pristupite Cofi AI asistentu",
+        "action": "Pogledaj Planove"
+      },
+      "disclaimer": "Cofi čita samo dogovorene (💚) poruke i potvrđene podatke."
+    },
+    "settings": {
+      "title": "Podešavanja",
+      "subtitle": "Upravljajte prostorom i preferencama",
+      "profile": {
+        "title": "Vaš Profil",
+        "displayName": "Ime za Prikaz",
+        "email": "Email"
+      },
+      "space": {
+        "title": "Podešavanja Prostora",
+        "name": "Ime Prostora",
+        "inviteCode": "Kod za Pozivnicu",
+        "regenerateCode": "Generiši Novi Kod"
+      },
+      "children": {
+        "title": "Deca",
+        "add": "Dodaj Dete",
+        "name": "Ime",
+        "nickname": "Nadimak",
+        "birthDate": "Datum Rođenja"
+      },
+      "notifications": {
+        "title": "Obaveštenja",
+        "push": "Push Obaveštenja",
+        "newMessage": "Nove Poruke",
+        "agreements": "Potvrde Dogovora",
+        "calendar": "Podsetnici Kalendara",
+        "expenses": "Ažuriranja Troškova",
+        "fakeCall": "Lažni Poziv (Premium)",
+        "voiceNote": "Glasovna Obaveštenja (Premium)",
+        "quietHours": "Tihi Sati"
+      },
+      "subscription": {
+        "title": "Pretplata",
+        "currentPlan": "Trenutni Plan",
+        "free": "Besplatno",
+        "basic": "Osnovni",
+        "premium": "Premium",
+        "upgrade": "Nadogradi Plan"
+      },
+      "danger": {
+        "title": "Opasna Zona",
+        "leaveSpace": "Napusti Prostor",
+        "leaveWarning": "Ovo će vas ukloniti iz zajedničkog prostora. Ova radnja se ne može poništiti.",
+        "deleteAccount": "Obriši Nalog"
+      }
+    },
+    "children": {
+      "noChildren": "Nema dodane dece",
+      "addFirst": "Dodajte svoje prvo dete"
+    },
+    "members": {
+      "you": "(Vi)",
+      "waitingForPartner": "Čeka se da partner pristupi..."
+    },
+    "errors": {
+      "spaceNotFound": "Prostor nije pronađen",
+      "invalidInvite": "Nevažeći ili istekli kod za pozivnicu",
+      "spaceFull": "Ovaj prostor već ima 2 člana",
+      "notMember": "Niste član ovog prostora"
+    }
   }
 }
